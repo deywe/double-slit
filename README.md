@@ -16,3 +16,5 @@ Key Concepts:
 
 To reproduce the validation metrics and the sovereignty graph:
 Bash
+Dataset 'sphy_validation_harpia_dataset.csv' exported.
+DIGITAL SIGNATURE (SHA-256): e836defa6f1e98eae1bbad6cca89562afd077cca1a1b7ba4a44d2ac1afd4834c
